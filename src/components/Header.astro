@@ -1,0 +1,60 @@
+---
+
+---
+
+<header>
+    <nav>
+        <a href="">Noticia 1</a> 
+        <a href="">Noticia 2</a>
+        <a href="">Noticia 3</a>
+    </nav>
+</header>
+<style>
+    header{
+        display: flex;
+        padding: 1rem;
+        justify-content: end;
+        animation: fadeIn 0.7s ease-in-out;
+
+     
+    }
+
+    @keyframes fadeIn{
+                from{ 
+                    opacity: 0;
+                    transform: translateY(-20px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+    nav{
+        display: flex;
+        gap: 1rem;
+        justify-content: end;
+        align-items: center;
+        
+
+        & a{
+            text-decoration: none;
+            font-size: 1.2rem;
+            color: white;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            
+
+            &:hover{
+                color: orangered;
+                transform: scale(1.1);
+            }
+
+            
+
+            
+        }
+        
+    }
+    
+</style>
